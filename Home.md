@@ -2,6 +2,14 @@ Welcome to the official documentation for **bifurcated_sort**, a hybrid sorting 
 
 This Wiki gives you a simple, structured view of how the algorithm works, how the package is used, and what each component does.
 
+## 📦 Installation (via pip)
+
+You can install **bifurcated_sort** directly from [PyPI](https://pypi.org/project/bifurcated-sort/):
+
+```bash
+pip install bifurcated_sort
+```
+
 ---
 
 ## **What Is bifurcated_sort?**
