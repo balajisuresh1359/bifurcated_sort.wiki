@@ -5,7 +5,7 @@ Below is the fastest way to start using the package.
 
 ---
 
-## ▶️ Basic Usage
+## Basic Usage
 
 ```python
 from bifurcated_sort import bfc_sort
