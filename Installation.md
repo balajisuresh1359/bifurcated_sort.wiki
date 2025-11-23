@@ -5,4 +5,6 @@
 
 ### Install Using pip: 
 
-### pip install bifurcated_sort
+```bash
+pip install bifurcated_sort
+```
