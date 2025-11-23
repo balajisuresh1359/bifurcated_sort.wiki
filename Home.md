@@ -15,6 +15,10 @@ This Wiki gives you a simple, structured view of how the algorithm works, how th
 
 It’s experimental & educational.
 
+
+https://github.com/user-attachments/assets/3bbda6ee-ecbf-45c7-b72d-7026ad5412a6
+
+
 ---
 
 ## **Quick Start**
